@@ -88,6 +88,27 @@
       color: var(--accent);
       font-size: 1.15em;
     }
+    .links {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.32em;
+      text-transform: uppercase;
+      line-height: 2.2;
+    }
+    .links a {
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+    }
+    .links a:hover,
+    .links a:focus-visible {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+    .links .sep {
+      color: var(--rule);
+      margin: 0 0.6em;
+    }
     footer {
       margin-top: 4rem;
       font-size: 0.85rem;
@@ -105,6 +126,11 @@
     <p class="lede">
       This is the home of the descendants of
       <span class="name">Late Mr. Mulkh Raj Chawla</span>
+    </p>
+    <p class="links">
+      <a href="https://members.chawla.family/request">Request a chawla.family address</a>
+      <span class="sep" aria-hidden="true">/</span>
+      <a href="https://members.chawla.family/directory">Members</a>
     </p>
   </main>
   <footer>&copy; <span id="y">2026</span> The Chawla Family</footer>
